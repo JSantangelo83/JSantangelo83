@@ -1,8 +1,6 @@
 # Hi, I'm Joaquin 👋
 
-\<p align="center">   \<b>Backend Developer · Security Enthusiast · AI Tinkerer\</b>   \<br/>   \<sub>Building things, breaking things, and occasionally automating the process.\</sub> \</p>
-
-\<p align="center">   \<img src="[https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square\&logo=typescript\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white](https://img.shields.io/badge/NestJS-E0234E?style=flat-square\&logo=nestjs\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black](https://img.shields.io/badge/Linux-FCC624?style=flat-square\&logo=linux\&logoColor=black)" />   \<img src="[https://img.shields.io/badge/Security-CTF-red?style=flat-square&logo=hackthebox&logoColor=white](https://img.shields.io/badge/Security-CTF-red?style=flat-square\&logo=hackthebox\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/AI-Agents-8A2BE2?style=flat-square](https://img.shields.io/badge/AI-Agents-8A2BE2?style=flat-square)" /> \</p>
+\<div align="center">   \<strong>Backend Developer · Security Enthusiast · AI Tinkerer\</strong>   \<br/>   \<sub>Building things, breaking things, and occasionally automating the process.\</sub>   \<br/>\<br/>   \<img src="[https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square\&logo=typescript\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white](https://img.shields.io/badge/NestJS-E0234E?style=flat-square\&logo=nestjs\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Arch_Linux-1793D1?style=flat-square&logo=arch-linux&logoColor=white](https://img.shields.io/badge/Arch_Linux-1793D1?style=flat-square\&logo=arch-linux\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Security-CTF-red?style=flat-square&logo=hackthebox&logoColor=white](https://img.shields.io/badge/Security-CTF-red?style=flat-square\&logo=hackthebox\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/AI-Agents-8A2BE2?style=flat-square](https://img.shields.io/badge/AI-Agents-8A2BE2?style=flat-square)" /> \</div>
 
 ---
 
@@ -31,7 +29,7 @@ LangChain, LangGraph, MCP and RAG. Building agents to automate my own job away.
 I use Arch, btw.
 
 | Component     | Tools             |
-| ------------- | ----------------- |
+| :------------ | :---------------- |
 | OS            | Arch Linux        |
 | Desktop       | Hyprland          |
 | Bar & widgets | Waybar, eww / ags |
@@ -43,6 +41,6 @@ Everything configured, tweaked and occasionally broken in → [dotfiles](https:/
 
 ---
 
-\<p align="center">
+\<div align="center">
 &#x20; \<sub>Made with curiosity, caffeine and questionable terminal configurations.\</sub>
-\</p>
+\</div>
